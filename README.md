@@ -13,43 +13,65 @@ I have specifically applied knowledge from two courses:
 
 The mash tun has served as a physical test platform for applying system identification and control theory to a real-world thermal system.
 
-## Mash Tun Construction
+The project is documented below in chronological order, from the first sketches to the final brew day.
 
-The starting point for this project was a relatively basic mash tun from Vevor, which only supported simple heating through its original controller.
+## 1. Mash Tun Design and Technical Drawings
 
-I decided to modify the vessel and develop a custom control system to improve temperature regulation and automate the brewing process.
+![Collage of the first ideas and technical drawings](1%20-%20Mash%20Tun%20Design%20and%20Technical%20Drawings/collage1.png)
 
-The mechanical work involved modifying the stainless-steel vessel, welding components, installing the necessary hardware and constructing an insulated enclosure.
+## 2. Initial Heating Prototype with Water Kettle
 
-### Fabrication
+![Initial heating prototype using a water kettle](2%20-%20Initial%20Heating%20Prototype%20with%20water%20kettle/water_kettle.png)
 
-The following photographs document parts of the fabrication process, including the initial measurements, stainless-steel vessel and welding.
+## 3. Small Mash Tun Fabrication
 
-![Measuring and preparing the mash tun](PicturesAndMovies/Messenger_creation_4173f95c-cf8a-44c2-b453-e0ffb5a68564.jpeg)
+The first physical build was a small mash tun made from stainless steel sheet metal. The mechanical work involved milling the bottom plate, welding the vessel and fitting a heating element from a water kettle.
 
-![Stainless steel mash tun during construction](PicturesAndMovies/Messenger_creation_5bf270db-cc4a-46d6-b6d5-01a36352e845.jpeg)
+![Collage of the small mash tun fabrication](3%20-%20Small%20Mash%20Tun%20Fabrication/collage3.svg)
 
-![Mash tun fabrication](PicturesAndMovies/IMG_20240509_135612.jpg)
-
-### Welding and Assembly
-
-![Welding the stainless steel vessel](PicturesAndMovies/IMG_20240512_223744.jpg)
-
-### Finished Mash Tun
-
-The finished vessel has an insulated exterior to reduce heat losses and improve thermal efficiency.
-
-![Finished insulated MashMachine](PicturesAndMovies/IMG_20240512_221559.jpg)
-
-### Construction Videos
-
-#### Welding
+### Welding Videos
 
 https://github.com/user-attachments/assets/f25a4e15-6e44-4505-bbf4-2bfe34d7de5a
 
 https://github.com/user-attachments/assets/1c13a10b-537a-4cbe-8e05-aff711293a5b
 
-## System Implementation
+## 4. Home Assistant Integration
+
+The system is integrated with Home Assistant for monitoring and interaction.
+
+A local Linux machine acts as a small server, running Home Assistant in a Docker container. The same setup also runs supporting services such as InfluxDB and Grafana.
+
+Communication between the ESP32 and Home Assistant is handled using MQTT.
+
+![Home Assistant dashboard](4%20-%20Home%20Assistant%20Integration/Home_assistant.jpg)
+
+![Early stage Home Assistant on phone](4%20-%20Home%20Assistant%20Integration/Home_assistant_early_stage_phone.jpg)
+
+## 5. Heating Element Failure
+
+![Collage of the heating element failure](5%20-%20Heating%20Element%20Failure/collage5.svg)
+
+## 6. Water-bath Heating System
+
+![Collage of the water-bath heating system](6%20-%20Water-bath%20Heating%20System/collage6.svg)
+
+## 7. Custom PCB Design for Mash Machine V1 and V2 Small Tun
+
+![Collage of the custom PCB for the small tun](7%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20small%20tun/MashTun_small_V2/collage7.svg)
+
+## 8. Original Vevor Mash Tun
+
+The starting point for the larger system was a relatively basic mash tun from Vevor, which only supported simple heating through its original controller.
+
+![Collage of the original Vevor mash tun](8%20-%20Original%20Vevor%20mash%20tun/collage8.svg)
+
+## 9. Vevor Mash Tun Modification Drawings
+
+I decided to modify the vessel and develop a custom control system to improve temperature regulation and automate the brewing process.
+
+![Collage of the Vevor modification drawings](9%20-%20Vevor%20Mash%20Tun%20Modification%20drawings/collage9.svg)
+
+## 10. Pump Integration on Vevor
 
 The original controller was removed and replaced with a custom-built ESP32-based control system.
 
@@ -61,50 +83,17 @@ Several hardware modifications were made:
 
 The circulation system improves temperature uniformity and makes the system more suitable for model-based control.
 
-The original system exhibited temperature overshoot of around 2°C. With the new controller, temperature regulation is significantly improved, with essentially no observable overshoot under normal operating conditions.
+![Collage of the pump integration](10%20-%20Pump%20Integration%20on%20Vevor/collage10.svg)
 
-Additional functionality includes:
+## 11. CAD and Wooden Frame Construction, Mash Tun and Lauter Tun Reconfiguration
 
-- Hop timers
-- Mash programs
-- Automated process control
-- Home Assistant integration
+![Collage of the CAD model and wooden frame construction](11%20-%20CAD%20and%20Wooden%20Frame%20Construction%2C%20Mash%20Tun%20and%20Lauter%20Tun%20Reconfiguration/collage11.svg)
 
-## System Identification
+## 12. Water Detection and Safety
 
-In the System Identification course, I used the mash tun to collect both estimation and validation data.
+![Collage of the water detection sensors](12%20-%20Water%20Detection%20and%20Safety/collage12.svg)
 
-Using the System Identification Toolbox in MATLAB, I derived state-space models for three different operating points:
-
-- 50°C
-- 65°C
-- 70°C
-
-### Estimation Data
-
-![Estimation data](https://github.com/user-attachments/assets/ba195b1b-06e1-48aa-bb03-8839d37782ae)
-
-### Validation Data
-
-![Validation data](https://github.com/user-attachments/assets/5fddf2a6-1d24-4b75-828c-5e1a164c7b52)
-
-### ARMAX Model
-
-![ARMAX model](https://github.com/user-attachments/assets/817960ff-72b0-4b29-8f30-a81d7583b2b1)
-
-All system matrices were computed in MATLAB and then implemented directly on the ESP32. The computational work was therefore performed offline rather than on the microcontroller.
-
-## Control System Design
-
-Once the state-space models had been obtained, I used the concepts from Design of Linear Control Systems to design controllers based on the identified models.
-
-I initially implemented a state-feedback LQR controller and later extended it to an LQG controller by adding a Kalman filter for state estimation.
-
-LQG requires an explicit state-space representation of the system dynamics. Unlike conventional PID control, which operates on the control error, LQG uses a model to estimate internal system states and calculate the control input.
-
-However, the LQG controller turned out to be somewhat excessive for this application, since the system exhibits slow and stable thermal dynamics. A well-tuned PID controller would likely have been sufficient.
-
-## Measurement System
+## 13. Changed Temperature Probe on Vevor from NTC to PT100
 
 The system initially used an NTC thermistor. This approach was eventually abandoned due to calibration difficulties and unreliable measurements.
 
@@ -132,13 +121,27 @@ The main reasons were:
 
 This change significantly improved the quality of the temperature measurements, which is particularly important for system identification and state estimation.
 
-## Home Assistant Integration
+![Collage of the NTC to PT100 probe change](13%20-%20Changed%20temperature%20probe%20on%20Vevor%20NTC%20to%20PT100/collage13.svg)
 
-The system is integrated with Home Assistant for monitoring and interaction.
+## 14. Custom PCB Design for Mash Machine V1 and V2 Vevor
 
-A local Linux machine acts as a small server, running Home Assistant in a Docker container. The same setup also runs supporting services such as InfluxDB and Grafana.
+![Collage of the custom PCB for the Vevor](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/collage14.svg)
 
-Communication between the ESP32 and Home Assistant is handled using MQTT.
+### PCB Layout
+
+![PCB back layer](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine_Back.svg)
+
+![PCB front layer](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine_Front.svg)
+
+![MashMachine V2 Vevor PT100 PCB](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine%20-%20V2%20VEVOR%20PT100.svg)
+
+## 15. Requirements Specification
+
+The requirements specification lists the brewing steps that need assistance from the brewer, and the notifications the system gives. The full text is available in [Requirement_spesification.md](15%20-%20Requirements%20specification/Requirement_spesification.md).
+
+![Requirements specification](15%20-%20Requirements%20specification/Requirement_spesification.png)
+
+## 16. Brewing Process Alarms with Home Assistant and Grafana Plots
 
 This setup enables:
 
@@ -148,6 +151,59 @@ This setup enables:
 - Remote interaction through the Home Assistant interface.
 
 The integration is useful not only for convenience, but also for collecting experimental data and observing controller performance over time.
+
+Additional functionality includes:
+
+- Hop timers
+- Mash programs
+- Automated process control
+- Home Assistant integration
+
+![Grafana plots of a brew](16%20-%20Brewing%20Process%20Alarms%20with%20HA%20and%20Grafana%20plots/Grafana.png)
+
+## 17. Final Result
+
+The finished vessel has an insulated exterior to reduce heat losses and improve thermal efficiency.
+
+The original system exhibited temperature overshoot of around 2°C. With the new controller, temperature regulation is significantly improved, with essentially no observable overshoot under normal operating conditions.
+
+![Collage of the final brew day](17%20-%20Final%20Result/collage17.svg)
+
+## 18. System Identification and Control Design
+
+In the System Identification course, I used the mash tun to collect both estimation and validation data.
+
+Using the System Identification Toolbox in MATLAB, I derived state-space models for three different operating points:
+
+- 50°C
+- 65°C
+- 75°C
+
+![Collage of the system identification work](System_Identification_for_Modified_VEVOR/collage18.svg)
+
+### 50°C
+
+![System identification at 50°C](System_Identification_for_Modified_VEVOR/ident_50.png)
+
+### 65°C
+
+![System identification at 65°C](System_Identification_for_Modified_VEVOR/ident_65.png)
+
+### 75°C
+
+![System identification at 75°C](System_Identification_for_Modified_VEVOR/ident_75.png)
+
+All system matrices were computed in MATLAB and then implemented directly on the ESP32. The computational work was therefore performed offline rather than on the microcontroller.
+
+### Control System Design
+
+Once the state-space models had been obtained, I used the concepts from Design of Linear Control Systems to design controllers based on the identified models.
+
+I initially implemented a state-feedback LQR controller and later extended it to an LQG controller by adding a Kalman filter for state estimation.
+
+LQG requires an explicit state-space representation of the system dynamics. Unlike conventional PID control, which operates on the control error, LQG uses a model to estimate internal system states and calculate the control input.
+
+However, the LQG controller turned out to be somewhat excessive for this application, since the system exhibits slow and stable thermal dynamics. A well-tuned PID controller would likely have been sufficient.
 
 ## System Characteristics
 
