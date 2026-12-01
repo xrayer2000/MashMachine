@@ -17,17 +17,17 @@ The project is documented below in chronological order, from the first sketches 
 
 ## 1. Mash Tun Design and Technical Drawings
 
-![Collage of the first ideas and technical drawings](1%20-%20Mash%20Tun%20Design%20and%20Technical%20Drawings/collage1.png)
+![Collage of the first ideas and technical drawings](PicturesAndMovies/images%20and%20movies%20for%20github/1%20-%20Mash%20Tun%20Design%20and%20Technical%20Drawings/collage1.png)
 
 ## 2. Initial Heating Prototype with Water Kettle
 
-![Initial heating prototype using a water kettle](2%20-%20Initial%20Heating%20Prototype%20with%20water%20kettle/water_kettle.png)
+![Initial heating prototype using a water kettle](PicturesAndMovies/images%20and%20movies%20for%20github/2%20-%20Initial%20Heating%20Prototype%20with%20water%20kettle/water_kettle.png)
 
 ## 3. Small Mash Tun Fabrication
 
 The first physical build was a small mash tun made from stainless steel sheet metal. The mechanical work involved milling the bottom plate, welding the vessel and fitting a heating element from a water kettle.
 
-![Collage of the small mash tun fabrication](3%20-%20Small%20Mash%20Tun%20Fabrication/collage3.svg)
+![Collage of the small mash tun fabrication](PicturesAndMovies/images%20and%20movies%20for%20github/3%20-%20Small%20Mash%20Tun%20Fabrication/collage3.svg)
 
 ### Welding Videos
 
@@ -43,33 +43,33 @@ A local Linux machine acts as a small server, running Home Assistant in a Docker
 
 Communication between the ESP32 and Home Assistant is handled using MQTT.
 
-![Home Assistant dashboard](4%20-%20Home%20Assistant%20Integration/Home_assistant.jpg)
+![Home Assistant dashboard](PicturesAndMovies/images%20and%20movies%20for%20github/4%20-%20Home%20Assistant%20Integration/Home_assistant.jpg)
 
-![Early stage Home Assistant on phone](4%20-%20Home%20Assistant%20Integration/Home_assistant_early_stage_phone.jpg)
+<img src="PicturesAndMovies/images%20and%20movies%20for%20github/4%20-%20Home%20Assistant%20Integration/Home_assistant_early_stage_phone.svg" alt="Early stage Home Assistant on phone" width="300">
 
 ## 5. Heating Element Failure
 
-![Collage of the heating element failure](5%20-%20Heating%20Element%20Failure/collage5.svg)
+![Collage of the heating element failure](PicturesAndMovies/images%20and%20movies%20for%20github/5%20-%20Heating%20Element%20Failure/collage5.svg)
 
 ## 6. Water-bath Heating System
 
-![Collage of the water-bath heating system](6%20-%20Water-bath%20Heating%20System/collage6.svg)
+![Collage of the water-bath heating system](PicturesAndMovies/images%20and%20movies%20for%20github/6%20-%20Water-bath%20Heating%20System/collage6.svg)
 
 ## 7. Custom PCB Design for Mash Machine V1 and V2 Small Tun
 
-![Collage of the custom PCB for the small tun](7%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20small%20tun/MashTun_small_V2/collage7.svg)
+![Collage of the custom PCB for the small tun](PicturesAndMovies/images%20and%20movies%20for%20github/7%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20small%20tun/MashTun_small_V2/collage7.svg)
 
 ## 8. Original Vevor Mash Tun
 
 The starting point for the larger system was a relatively basic mash tun from Vevor, which only supported simple heating through its original controller.
 
-![Collage of the original Vevor mash tun](8%20-%20Original%20Vevor%20mash%20tun/collage8.svg)
+![Collage of the original Vevor mash tun](PicturesAndMovies/images%20and%20movies%20for%20github/8%20-%20Original%20Vevor%20mash%20tun/collage8.svg)
 
 ## 9. Vevor Mash Tun Modification Drawings
 
 I decided to modify the vessel and develop a custom control system to improve temperature regulation and automate the brewing process.
 
-![Collage of the Vevor modification drawings](9%20-%20Vevor%20Mash%20Tun%20Modification%20drawings/collage9.svg)
+![Collage of the Vevor modification drawings](PicturesAndMovies/images%20and%20movies%20for%20github/9%20-%20Vevor%20Mash%20Tun%20Modification%20drawings/collage9.svg)
 
 ## 10. Pump Integration on Vevor
 
@@ -83,15 +83,15 @@ Several hardware modifications were made:
 
 The circulation system improves temperature uniformity and makes the system more suitable for model-based control.
 
-![Collage of the pump integration](10%20-%20Pump%20Integration%20on%20Vevor/collage10.svg)
+![Collage of the pump integration](PicturesAndMovies/images%20and%20movies%20for%20github/10%20-%20Pump%20Integration%20on%20Vevor/collage10.svg)
 
 ## 11. CAD and Wooden Frame Construction, Mash Tun and Lauter Tun Reconfiguration
 
-![Collage of the CAD model and wooden frame construction](11%20-%20CAD%20and%20Wooden%20Frame%20Construction%2C%20Mash%20Tun%20and%20Lauter%20Tun%20Reconfiguration/collage11.svg)
+![Collage of the CAD model and wooden frame construction](PicturesAndMovies/images%20and%20movies%20for%20github/11%20-%20CAD%20and%20Wooden%20Frame%20Construction%2C%20Mash%20Tun%20and%20Lauter%20Tun%20Reconfiguration/collage11.svg)
 
 ## 12. Water Detection and Safety
 
-![Collage of the water detection sensors](12%20-%20Water%20Detection%20and%20Safety/collage12.svg)
+![Collage of the water detection sensors](PicturesAndMovies/images%20and%20movies%20for%20github/12%20-%20Water%20Detection%20and%20Safety/collage12.svg)
 
 ## 13. Changed Temperature Probe on Vevor from NTC to PT100
 
@@ -121,25 +121,25 @@ The main reasons were:
 
 This change significantly improved the quality of the temperature measurements, which is particularly important for system identification and state estimation.
 
-![Collage of the NTC to PT100 probe change](13%20-%20Changed%20temperature%20probe%20on%20Vevor%20NTC%20to%20PT100/collage13.svg)
+![Collage of the NTC to PT100 probe change](PicturesAndMovies/images%20and%20movies%20for%20github/13%20-%20Changed%20temperature%20probe%20on%20Vevor%20NTC%20to%20PT100/collage13.svg)
 
 ## 14. Custom PCB Design for Mash Machine V1 and V2 Vevor
 
-![Collage of the custom PCB for the Vevor](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/collage14.svg)
+![Collage of the custom PCB for the Vevor](PicturesAndMovies/images%20and%20movies%20for%20github/14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/collage14.svg)
 
 ### PCB Layout
 
-![PCB back layer](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine_Back.svg)
+![PCB back layer](PicturesAndMovies/images%20and%20movies%20for%20github/14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine_Back_Cropped.svg)
 
-![PCB front layer](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine_Front.svg)
+![PCB front layer](PicturesAndMovies/images%20and%20movies%20for%20github/14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine_Front_Cropped.svg)
 
-![MashMachine V2 Vevor PT100 PCB](14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine%20-%20V2%20VEVOR%20PT100.svg)
+![MashMachine V2 Vevor PT100 PCB](PicturesAndMovies/images%20and%20movies%20for%20github/14%20-%20Custom%20PCB%20Design%20for%20Mash%20Machine%20V1%20and%20V2%20VEVOR/MashMachine%20-%20V2%20VEVOR%20PT100.svg)
 
 ## 15. Requirements Specification
 
-The requirements specification lists the brewing steps that need assistance from the brewer, and the notifications the system gives. The full text is available in [Requirement_spesification.md](15%20-%20Requirements%20specification/Requirement_spesification.md).
+The requirements specification lists the brewing steps that need assistance from the brewer, and the notifications the system gives. The full text is available in [Requirement_spesification.md](PicturesAndMovies/images%20and%20movies%20for%20github/15%20-%20Requirements%20specification/Requirement_spesification.md).
 
-![Requirements specification](15%20-%20Requirements%20specification/Requirement_spesification.png)
+![Requirements specification](PicturesAndMovies/images%20and%20movies%20for%20github/15%20-%20Requirements%20specification/Requirement_spesification.png)
 
 ## 16. Brewing Process Alarms with Home Assistant and Grafana Plots
 
@@ -159,7 +159,7 @@ Additional functionality includes:
 - Automated process control
 - Home Assistant integration
 
-![Grafana plots of a brew](16%20-%20Brewing%20Process%20Alarms%20with%20HA%20and%20Grafana%20plots/Grafana.png)
+![Grafana plots of a brew](PicturesAndMovies/images%20and%20movies%20for%20github/16%20-%20Brewing%20Process%20Alarms%20with%20HA%20and%20Grafana%20plots/Grafana.png)
 
 ## 17. Final Result
 
@@ -167,7 +167,7 @@ The finished vessel has an insulated exterior to reduce heat losses and improve 
 
 The original system exhibited temperature overshoot of around 2°C. With the new controller, temperature regulation is significantly improved, with essentially no observable overshoot under normal operating conditions.
 
-![Collage of the final brew day](17%20-%20Final%20Result/collage17.svg)
+![Collage of the final brew day](PicturesAndMovies/images%20and%20movies%20for%20github/17%20-%20Final%20Result/collage17.svg)
 
 ## 18. System Identification and Control Design
 
@@ -179,19 +179,21 @@ Using the System Identification Toolbox in MATLAB, I derived state-space models 
 - 65°C
 - 75°C
 
-![Collage of the system identification work](System_Identification_for_Modified_VEVOR/collage18.svg)
+### Estimation and Validation Data
+
+![Estimation and validation data at 50, 65 and 75°C](PicturesAndMovies/images%20and%20movies%20for%20github/System_Identification_for_Modified_VEVOR/50_65_75_degreeds_est_val_data.png)
 
 ### 50°C
 
-![System identification at 50°C](System_Identification_for_Modified_VEVOR/ident_50.png)
+![System identification at 50°C](PicturesAndMovies/images%20and%20movies%20for%20github/System_Identification_for_Modified_VEVOR/ident_50.png)
 
 ### 65°C
 
-![System identification at 65°C](System_Identification_for_Modified_VEVOR/ident_65.png)
+![System identification at 65°C](PicturesAndMovies/images%20and%20movies%20for%20github/System_Identification_for_Modified_VEVOR/ident_65.png)
 
 ### 75°C
 
-![System identification at 75°C](System_Identification_for_Modified_VEVOR/ident_75.png)
+![System identification at 75°C](PicturesAndMovies/images%20and%20movies%20for%20github/System_Identification_for_Modified_VEVOR/ident_75.png)
 
 All system matrices were computed in MATLAB and then implemented directly on the ESP32. The computational work was therefore performed offline rather than on the microcontroller.
 

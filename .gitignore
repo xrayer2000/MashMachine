@@ -7,4 +7,9 @@ configuration.yaml
 save config file from linux.txt
 API_token_InfluxDB.txt
 bugg!.png
-/PicturesAndMovies/
+/PicturesAndMovies/*
+!/PicturesAndMovies/images and movies for github/
+!/PicturesAndMovies/Mash Tun Journey.txt
+Thumbs.db
+*.mp4
+*.kra

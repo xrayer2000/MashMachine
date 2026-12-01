@@ -1,0 +1,35 @@
+## MashMachine Development Milestones
+
+1. **Mash Tun Design and Technical Drawings.** Created the initial design and technical drawings of the mash tun, establishing the mechanical layout and dimensions for fabrication.
+
+2. **Initial Heating Prototype with Water Kettle.** Built an initial heating prototype using a water boiling kettle controlled by a solid state relay (SSR).
+
+3. **Small Mash Tun Fabrication.** Fabricated a small stainless steel mash tun by welding the vessel at XP together with Simon.
+
+4. **Home Assistant Integration.** Integrated MashMachine with Home Assistant to enable monitoring and interaction with the brewing system. Added InfluxDB for data storage and Grafana for visualisation of brewing data.
+
+5. **Heating Element Failure.** Mash settled directly on the heating element, preventing water circulation and adequate cooling. This caused the element to overheat and burn out, melting the cables underneath.
+
+6. **Water-Bath Heating System.** Redesigned the small mash tun with indirect water bath heating to prevent direct contact between the mash and the heating element.
+
+7. **Custom PCB Design for Mash Machine V1 and V2 (Small Tun).** Designed the first two custom PCB versions for the small mash tun, moving the control electronics from loose prototyping onto a proper board.
+
+8. **Original Vevor Mash Tun.** Acquired a larger Vevor mash tun to serve as the new platform for further development and modifications.
+
+9. **Vevor Mash Tun Modification Drawings.** Documented and drew up the modifications to the Vevor mash tun, which included removing its original electronics and controller to prepare it for custom hardware and control.
+
+10. **Pump Integration on Vevor.** Integrated a pump to improve wort circulation and achieve a more homogeneous temperature distribution throughout the mash.
+
+11. **CAD and Wooden Frame Construction, Mash Tun and Lauter Tun Reconfiguration.** Designed the mechanical layout in CAD and built a wooden frame for the mash tun and lauter tun, providing the height difference needed for gravity assisted wort transfer. Converted the original small tun into a lauter tun and repurposed the Vevor vessel as the new mash tun.
+
+12. **Water Detection and Safety.** Tested capacitive and proximity sensors for water level detection, but neither proved reliable. Implemented a mechanical float switch as a safety interlock to prevent dry boiling, which could cause overheating, equipment damage and potentially a fire.
+
+13. **Changed Temperature Probe on Vevor from NTC to PT100.** Evaluated NTC thermistors against PT100 RTDs, comparing measurement characteristics, linearity and suitability for accurate temperature control, and switched the Vevor to PT100.
+
+14. **Custom PCB Design for Mash Machine V1 and V2 (Vevor).** Designed custom PCBs in KiCad for the Vevor setup, incorporating the control electronics and 230 VAC integration with appropriate safety considerations. Ordered the manufactured boards from JLCPCB.
+
+15. **Requirements Specification.** Defined the requirements for the system and applied system identification and control theory to develop the temperature control. Progressed from PID to LQR and LQE, combined into an LQG controller, with three linearized operating regions at 50°C, 65°C and 75°C and a separate boiling controller activated above 95°C.
+
+16. **Brewing Process Alarms with HA and Grafana Plots.** Implemented alarms through Home Assistant to notify the user about important events and transitions between brewing stages, together with Grafana plots of the process.
+
+17. **Final Result.** The finished MashMachine, with the full hardware, control system and monitoring working together.
