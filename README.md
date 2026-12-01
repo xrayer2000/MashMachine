@@ -35,6 +35,8 @@ https://github.com/user-attachments/assets/f25a4e15-6e44-4505-bbf4-2bfe34d7de5a
 
 https://github.com/user-attachments/assets/1c13a10b-537a-4cbe-8e05-aff711293a5b
 
+https://github.com/user-attachments/assets/ac5284b7-3b2d-48e0-af42-273e9be539e9
+
 ## 4. Home Assistant Integration
 
 The system is integrated with Home Assistant for monitoring and interaction.
